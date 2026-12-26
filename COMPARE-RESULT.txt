@@ -1,0 +1,17 @@
+$ python compare.py OUT_DIR
+1. false claims given to Lean: 2, all refused
+2. sets that can be finished: 92, all "maybe"; controls: 21, of them "no": 21
+3. counts with 8 helpers               Lean          C++
+   sets on the last level           297,358      297,358
+   one helper further            17,918,490   17,918,490
+   dropped by rule S1            10,039,308   10,039,308
+   quick tests 7,878,760, exact test needed for 545 of them, solutions 0
+ALL EQUAL, 172 s
+
+$ python compare.py OUT_DIR --big
+3. counts with 9 helpers               Lean          C++
+   sets on the last level         8,684,434    8,684,434
+   one helper further           688,406,185  688,406,185
+   dropped by rule S1           270,851,533  270,851,533
+   quick tests 417,511,259, exact test needed for 27,807 of them, solutions 0
+ALL EQUAL, 180 s

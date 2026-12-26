@@ -1,0 +1,51 @@
+{
+ "helpers": 9,
+ "bound": 17,
+ "theorems": {
+  "Search17.at_least_17": {
+   "standard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "computed": 49
+  },
+  "Puzzle.at_most_23": {
+   "standard": [
+    "propext"
+   ],
+   "computed": 0
+  },
+  "Puzzle.at_least_17": {
+   "standard": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+   ],
+   "computed": 49
+  }
+ },
+ "parts": 48,
+ "threads": 6,
+ "pieces_computed_in_this_call": 49,
+ "seconds": {
+  "build": 7.5,
+  "search": 152.9,
+  "last_files": 1.4,
+  "second_kernel": 7.4
+ },
+ "seconds_of_all_processes": 902.9,
+ "largest_memory_MB": 397,
+ "second_kernel": "4590 declarations accepted; refused with one number changed",
+ "lean": "4.36.0-rc1",
+ "system": "Windows 11",
+ "sha256": {
+  "DoubleLilyPad.lean": "7574cf5641f528eaf25cd7ba66da35c04df5a7cd742be39fe8e741b55ccc475d",
+  "Search.lean": "08f061c7d4ccf2923e6d9ba410a2abfc43efc7476390bb21d1a6963f530f54c3",
+  "Proof.lean": "5bc4ca2a8e7af103ec381d2860ea5aaf5c817be503cd9452e39fa913dba6fabf",
+  "Run.lean": "4d5571280e1501b618312004879c41e3f583efb639acb12dec66cc7627500bb3",
+  "AtLeast17.lean": "0fd7e90fde8b4d12b5e722de14a1606a0c3f76322e6d4e8f29a69014ff13db09",
+  "Puzzle.lean": "d165ca2bf9a57fd59e2ddf9466c38a135b75233d1110deaad96a8d7376bf74c1"
+ },
+ "date": "2026-12-26"
+}
