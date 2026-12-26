@@ -1,5 +1,7 @@
 # At least 17
 
+**New on 2026-12-26: at least 18.** The next step is proved too, with a new search. It has its own page: [18-L-23](https://github.com/AiProphet13/18-L-23). So the shortest program for the puzzle below has between 18 and 23 instructions. This page is about the 17.
+
 **Every program for the puzzle below has at least 17 instructions.** This is a theorem in Lean 4: Lean checked the proof that the search behind it skips nothing, and Lean ran the search. The 49 answers of that long calculation are taken on trust (see "What you have to trust"). A program with 23 instructions is known, so the shortest one has between 17 and 23.
 
 AI sessions wrote the search and the proof, and ran them. No human has reviewed them.
@@ -63,7 +65,7 @@ Also checked: 92 sets that can be finished with three more helpers (the search m
 
 ## What this does not show
 
-* Nothing about 18 instructions or more. Whether the shortest program has 17, 18, ... or 23 is open.
+* This search says nothing about 18 instructions or more. For 18 see [18-L-23](https://github.com/AiProphet13/18-L-23). Whether the shortest program has 18, 19, ... or 23 is open.
 * Nothing about other start numbers, targets or limits.
 * Whether anybody has done this before. The literature was not searched.
 
